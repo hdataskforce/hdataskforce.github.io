@@ -11,6 +11,19 @@
   note: "Eight papers, with a focus on interpretable high dimensional data mining."
 
 - type: Workshops
+  year: 2025
+  title: "HDM'25: 12th ICDM Workshop on High Dimensional Data Mining"
+  url: /hdm25/
+  venue: "ICDM 2025, Washington DC, USA"
+  note: "Three papers, from persistent homology to graph generation."
+
+- type: Workshops
+  year: 2024
+  title: "HDM'24: 11th ICDM Workshop on High Dimensional Data Mining"
+  url: https://www.cs.bham.ac.uk/~axk/hdm24.html
+  venue: "ICDM 2024, Abu Dhabi, UAE, 9 December 2024"
+
+- type: Workshops
   year: 2020
   title: "HDM'20: High Dimensional Data Mining Workshop"
   url: /2020/03/25/hdm20-high-dimensional-data-mining-workshop/

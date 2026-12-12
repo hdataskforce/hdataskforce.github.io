@@ -17,7 +17,7 @@ lead: >-
 IEEE International Conference on Data Mining (ICDM).</p>{% endif %}
 <ul>
 {% for a in items %}{% if a.url contains "://" %}{% assign href = a.url %}{% else %}{% assign href = a.url | relative_url %}{% endif %}
-  <li><strong>{{ a.year }} · <a href="{{ href }}">{{ a.title }}</a></strong>{% if a.venue %}, {{ a.venue }}{% endif %}.{% if a.note %} {{ a.note }}{% endif %}</li>
+  <li><strong>{{ a.year }} · {% if a.url %}<a href="{{ href }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}</strong>{% if a.venue %}, {{ a.venue }}{% endif %}.{% if a.note %} {{ a.note }}{% endif %}</li>
 {% endfor %}
 </ul>
 {% endif %}

@@ -46,7 +46,9 @@ Highlights are below; see [Activities]({{ '/activities/' | relative_url }}) for 
 - **HDM workshop series.** We organise the International Workshop on High Dimensional Data
   Mining, held with the IEEE International Conference on Data Mining (ICDM). The
   [13th edition, HDM'26]({{ '/hdm26/' | relative_url }}),
-  took place in Shenyang, China, in November 2026.
+  took place in Shenyang, China, in November 2026, following
+  [HDM'25]({{ '/hdm25/' | relative_url }}) in Washington DC and
+  [HDM'24](https://www.cs.bham.ac.uk/~axk/hdm24.html) in Abu Dhabi.
 - **Special sessions and tutorials** at IEEE conferences, such as the
   [special session at IEEE CIDM 2014]({{ '/2014/03/26/special-session-at-ieee-cidm-2014-on-high-dimensional-data-analysis-theoretical-advances-and-applications/' | relative_url }})
   and the [IJCNN 2015 tutorial on embedding methods]({{ '/2015/05/05/tutorial-at-ijcnn-on-embedding-methods/' | relative_url }}).
